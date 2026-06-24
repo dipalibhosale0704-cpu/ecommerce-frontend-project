@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    height: fit-content;
+    border: solid;
+    background-color: bisque;
+}
+nav{
+    /* border: solid red; */
+    height: 70px;
+
+    /* flex */
+    display: flex;
+    justify-content: space-around;
+    align-items: center ;
+    background-color: black;
+
+}
+nav a{
+    font-size: 24px;
+    text-decoration: none;
+    color: gold;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 900;
+}
+nav a:hover{
+    text-decoration: underline;
+    color: yellow;
+    
+}
+nav button{
+    background-color: transparent;
+    border: none;
+    font-size: 30px;
+    padding: 2px;
+    text-align: center;
+}
+
+nav button:hover{
+    background-color: rgb(94, 94, 94);
+    border-radius: 100%;
+}
+
+.sale{
+    background-color: red;
+    color: white;
+    font-size: 40px;
+}
+.index-main section:first-child{
+    position:relative;
+}
+.right-btn{
+    position: absolute;
+    top: 40%;
+    right: 20px;
+    border-radius: 100%;
+    font-size: 60px;
+    background-color: transparent;
+    color: white;
+    border: none;
+}
+.left-btn{
+    position: absolute;
+    top: 40%;
+    left: 20px;
+    border-radius: 100%;
+    font-size: 60px;
+    background-color: transparent;
+    color: white;
+    border: none;
+}
+
+
+/* footer code start here */
+
+
+footer{
+    border: solid ;
+    background-color: rgb(176, 176, 221);
+    height: 50vh;
+}
+
+
+/* footer code end here */

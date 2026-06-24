@@ -1,0 +1,24 @@
+#wrapper{
+    border: solid red;
+    background-color: rgb(247, 217, 141);
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#pop-up{
+    border: solid ;
+    background-color: cadetblue;
+    height: 50vh;
+    width: 50vw;
+    display: flex;
+    justify-content: end;
+    align-items: start;
+}
+#open-popUp{
+    display: none;    
+   
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
